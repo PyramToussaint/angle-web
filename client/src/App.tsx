@@ -104,6 +104,12 @@ export default function App() {
           <Route path="/tes"><Quiz key="t" title="Tès rapid" items={test} graded /></Route>
           <Route><h1>Paj sa a pa egziste.</h1><Link href="/">Tounen nan akèy</Link></Route>
         </Switch>
+        <footer className="contact">
+          <h2>Kontakte nou</h2>
+          <p><a href="tel:+50935836661">+509 3583 6661</a></p>
+          <p><a href="tel:+50938616116">+509 3861 6116</a></p>
+          <address>Fleurenceau, Saint-Marc, Ayiti</address>
+        </footer>
       </main>
     </div>
   );
