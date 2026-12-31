@@ -1,0 +1,30 @@
+@import "tailwindcss";
+:root{--paper:#F7F4ED;--ink:#171A1C;--coral:#FF6B4A}
+body{background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+h1{font-size:2rem;font-weight:800;line-height:1.1;margin:0 0 16px}
+h2{font-size:1.2rem;font-weight:800}
+.shell{display:grid;grid-template-columns:210px 1fr;min-height:100vh}
+nav{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:8px;padding:20px;border-right:2px solid var(--ink)}
+nav a{display:flex;gap:8px;align-items:center;padding:8px;border-radius:8px}
+nav a[aria-current]{background:var(--ink);color:#fff}
+.logo span{display:inline-block;background:var(--ink);color:#fff;padding:2px 9px;border-bottom:4px solid var(--coral)}
+main{padding:32px;max-width:900px;width:100%}
+.hero{border-bottom:2px solid var(--ink);padding-bottom:24px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{display:block;background:#fff;border:2px solid var(--ink);border-radius:12px;box-shadow:4px 4px 0 var(--ink);padding:20px;margin:12px 0}
+.mint{background:#DFF4E9}.lav{background:#F2E5FF}.yellow{background:#F4E6A8}
+button,.button{display:inline-block;border:2px solid var(--ink);border-radius:8px;padding:10px 16px;font-weight:700;background:#fff;cursor:pointer}
+button:enabled:hover,.button:hover{transform:translateY(-2px);box-shadow:0 3px 0 var(--ink)}
+button:disabled{cursor:default}
+.cta{background:var(--coral)}
+.option{display:block;width:100%;text-align:left;margin:10px 0}
+.option.good{background:#DFF4E9}.option.bad{background:#ffd9d0}
+.dots{color:var(--coral)}progress{width:100%;accent-color:var(--coral)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media(max-width:700px){
+ .shell{display:block}
+ nav{position:fixed;inset:auto 0 0 0;height:auto;flex-direction:row;justify-content:space-around;padding:6px;background:var(--paper);border:0;border-top:2px solid var(--ink);z-index:1}
+ nav a{flex-direction:column;gap:0;font-size:12px;padding:4px}
+ .logo{display:none}.login{font-size:12px;padding:4px 6px}
+ main{padding:20px 16px 96px}
+}
